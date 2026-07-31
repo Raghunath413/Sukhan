@@ -1,0 +1,84 @@
+{
+  "navbar": {
+    "home": "Home",
+    "poets": "Poets",
+    "books": "Books",
+    "archive": "Archive",
+    "collections": "Collections",
+    "searchPlaceholder": "Search for poems, poets, or genres...",
+    "searching": "Searching...",
+    "noResults": "No results",
+    "accountSettings": "Account Settings",
+    "myProfile": "My Profile",
+    "adminPanel": "Admin Panel",
+    "logout": "Logout"
+  },
+
+  "home": {
+    "badge": "Where words find there meaning",
+    "heroTitle": "Sukhan",
+    "heroSubtitle": "Adab-e-Urdu",
+    "heroDescription": "We only wrote emotions, but the world called it poetry.",
+    "readPoetry": "Read Poetry",
+    "submitGhazal": "Submit Your Ghazal",
+    "shayarOfWeek": "Poet of the Week",
+
+    "categories": {
+      "ghazal": "Ghazals",
+      "nazm": "Nazms",
+      "sufi": "Sufism",
+      "archive": "Archives",
+      "ghazalDesc": "Deep emotions",
+      "nazmDesc": "Modern narratives",
+      "sufiDesc": "Divine connection",
+      "archiveDesc": "Old classics"
+    },
+
+    "poetrySection": {
+      "title": "Intikhab-e-Sukhan",
+      "subtitle": "Selected masterpieces for the soulful reader.",
+      "viewAll": "View All Poems"
+    },
+
+    "booksSection": {
+      "title": "Kutub-e-Sukhan",
+      "subtitle": "Timeless books to deepen your literary soul.",
+      "viewAll": "View All Books",
+      "explore": "Explore",
+      "view": "View"
+    },
+
+    "cta": {
+      "title": "Publish Your Words",
+      "description": "Sukhan is not just a website, it is a movement. If you write poetry, join us today.",
+      "button": "Write Your Poetry",
+      "stats": "Over 10,000 Ghazals Shared"
+    }
+  },
+
+  "footer": {
+    "tagline": "An initiative of Urdu literature",
+    "description": "A place where words touch the soul.",
+
+    "categoriesTitle": "Categories",
+    "ghazals": "Ghazals",
+    "nazm": "Nazms & Rubai",
+    "sufi": "Sufi Poetry",
+    "modern": "Modern Verse",
+
+    "community": "Community",
+    "submit": "Submit Poetry",
+    "poetsDirectory": "Poets Directory",
+    "events": "Literature Events",
+    "donate": "Donate for Art",
+
+    "connect": "Connect With Us",
+    "location": "Virtual Hub for Literature, New Delhi, India",
+    "website": "://sukhan.com",
+    "spread": "Spreading Adab Worldwide",
+
+    "copyright": "Crafted with love for Poetry Lovers.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Art"
+  }
+}
